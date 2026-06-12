@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Bharathwaj A | Data Analyst & Developer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Bharathwaj A, a B.Sc. Computer Science with Data Analytics graduate. Skilled in Python, SQL, Data Visualization, and Web Development.">
+  <meta name="keywords" content="Bharathwaj A, Data Analyst, Portfolio, Python, SQL, Data Analytics Coimbatore, MERN Stack, Unity Developer, Portfolio Website">
+  <meta name="author" content="Bharathwaj A">
+  
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:title" content="Bharathwaj A | Data Analyst & Developer Portfolio">
+  <meta property="og:description" content="Explore the projects, certifications, and technical skills of Bharathwaj A.">
+  <meta property="og:image" content="avatar.png">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Outfit:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cyber-theme">
+  
+  <!-- Decorative Grid Overlay -->
+  <div class="grid-overlay"></div>
+  <div class="scanlines"></div>
+
+  <!-- Outer Cyber Frame -->
+  <div id="cyber-frame-wrapper" class="cyber-frame">
+    
+    <!-- Top HUD Status Bar -->
+    <header class="hud-header">
+      <div class="hud-left">
+        <span class="status-indicator active"></span>
+        <span class="hud-label tracking-wide">SYSTEM: BHARATHWAJ // DATACORE_v2.6</span>
+      </div>
+      <div class="hud-center">
+        <span class="decor-coord">[10.9780° N, 76.9616° E]</span>
+      </div>
+      <div class="hud-right">
+        <div class="hud-timer">
+          <span class="hud-small">LOC_TIME //</span>
+          <span id="hud-clock">00:00:00</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Side Cyber Navigation Dock -->
+    <nav class="hud-navigation" aria-label="Main Navigation">
+      <div class="nav-logo">
+        <span class="nav-logo-text">B</span>
+        <span class="nav-logo-bracket">]</span>
+      </div>
+      <ul class="nav-list">
+        <li>
+          <a href="#hero" class="nav-link active" id="nav-hero-link" title="Overview">
+            <span class="nav-num">01</span>
+            <span class="nav-text">OVERVIEW</span>
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="nav-link" id="nav-skills-link" title="Skills Core">
+            <span class="nav-num">02</span>
+            <span class="nav-text">SKILLS</span>
+          </a>
+        </li>
+        <li>
+          <a href="#projects" class="nav-link" id="nav-projects-link" title="Deployments">
+            <span class="nav-num">03</span>
+            <span class="nav-text">PROJECTS</span>
+          </a>
+        </li>
+        <li>
+          <a href="#experience" class="nav-link" id="nav-exp-link" title="Timelines">
+            <span class="nav-num">04</span>
+            <span class="nav-text">EXPERIENCE</span>
+          </a>
+        </li>
+        <li>
+          <a href="#credentials" class="nav-link" id="nav-credentials-link" title="Credentials">
+            <span class="nav-num">05</span>
+            <span class="nav-text">CREDENTIALS</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="nav-link" id="nav-contact-link" title="Terminal Link">
+            <span class="nav-num">06</span>
+            <span class="nav-text">CONTACT</span>
+          </a>
+        </li>
+      </ul>
+      <div class="nav-decor-line"></div>
+    </nav>
+
+    <!-- Main Workspace Frame -->
+    <main class="workspace-main">
+      
+      <!-- HERO / OVERVIEW SECTION -->
+      <section id="hero" class="workspace-section active-section">
+        <div class="section-corner tl"></div>
+        <div class="section-corner tr"></div>
+        <div class="section-corner bl"></div>
+        <div class="section-corner br"></div>
+        
+        <div class="hero-grid">
+          <!-- Avatar Panel -->
+          <div class="avatar-card">
+            <div class="avatar-frame">
+              <div class="avatar-glitch-overlay"></div>
+              <img src="avatar.png" alt="Bharathwaj A Digital Representation" class="avatar-img" id="avatar-image">
+              <div class="corner-target-1"></div>
+              <div class="corner-target-2"></div>
+              <div class="corner-target-3"></div>
+              <div class="corner-target-4"></div>
+            </div>
+            <div class="avatar-footer">
+              <span class="pulse-dot"></span>
+              <span class="mono-label">AVATAR_LINK: ESTABLISHED</span>
+            </div>
+          </div>
+          
+          <!-- Quick Bio Panel -->
+          <div class="bio-panel">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">PROFILE_INIT.SH</span>
+            </div>
+            <div class="terminal-body">
+              <div class="profile-meta">
+                <span class="tag-accent text-glow">HELLO WORLD //</span>
+                <h1 class="main-title text-glow-white">BHARATHWAJ A</h1>
+                <h2 class="sub-role"><span class="cursor-typewriter" id="typewriter-role"></span></h2>
+              </div>
+              
+              <div class="bio-text">
+                <p>
+                  Final-year B.Sc. Computer Science with Data Analytics student with deep expertise in Python, SQL, and data visualization. Skilled in extracting analytical models and engineering software architectures from data pools. Adaptive problem solver looking to engineer solutions and fuel business decisions.
+                </p>
+              </div>
+
+              <!-- Live Status Metrics -->
+              <div class="status-grid">
+                <div class="status-box">
+                  <span class="status-lbl">SECTOR</span>
+                  <span class="status-val text-glow-cyan">Data Analytics / Dev</span>
+                </div>
+                <div class="status-box">
+                  <span class="status-lbl">CLASS</span>
+                  <span class="status-val text-glow-purple">Final-Year B.Sc.</span>
+                </div>
+                <div class="status-box">
+                  <span class="status-lbl">LOCATION</span>
+                  <span class="status-val text-glow-teal">Coimbatore, India</span>
+                </div>
+                <div class="status-box">
+                  <span class="status-lbl">CONNECTION</span>
+                  <span class="status-val text-glow-green">OPEN TO OFFERS</span>
+                </div>
+              </div>
+
+              <!-- Quick Links -->
+              <div class="hero-actions">
+                <a href="#contact" class="cyber-btn primary-btn" id="hero-connect-btn">
+                  <span class="btn-glitch"></span>
+                  <span class="btn-text">ESTABLISH LINK</span>
+                  <span class="btn-arrow">&gt;&gt;</span>
+                </a>
+                <a href="Bharath_A_final.pdf" target="_blank" class="cyber-btn secondary-btn" id="hero-download-btn">
+                  <span class="btn-text">DOWNLOAD DOSSID.PDF</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="workspace-section">
+        <div class="section-corner tl"></div>
+        <div class="section-corner tr"></div>
+        <div class="section-corner bl"></div>
+        <div class="section-corner br"></div>
+
+        <div class="section-header">
+          <div class="header-prefix">// CORE SKILLSETS</div>
+          <h2 class="section-title">SKILLS MATRIX</h2>
+          <div class="header-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Category: Technical Core -->
+          <div class="skills-card glass-panel" id="card-tech-skills">
+            <div class="card-accent-line"></div>
+            <h3 class="card-title text-glow"><span class="brackets">[</span> CORE TECHNICAL SKILLS <span class="brackets">]</span></h3>
+            
+            <div class="skill-meter-list">
+              <div class="skill-meter-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python Programming</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="progress-bar-wrapper">
+                  <div class="progress-fill fill-teal" style="width: 0%;" data-level="90%"></div>
+                </div>
+              </div>
+
+              <div class="skill-meter-item">
+                <div class="skill-info">
+                  <span class="skill-name">SQL (Data Querying & Schema Design)</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="progress-bar-wrapper">
+                  <div class="progress-fill fill-cyan" style="width: 0%;" data-level="85%"></div>
+                </div>
+              </div>
+
+              <div class="skill-meter-item">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript & MERN Stack</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="progress-bar-wrapper">
+                  <div class="progress-fill fill-purple" style="width: 0%;" data-level="80%"></div>
+                </div>
+              </div>
+
+              <div class="skill-meter-item">
+                <div class="skill-info">
+                  <span class="skill-name">Data Analytics & Visualization</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="progress-bar-wrapper">
+                  <div class="progress-fill fill-green" style="width: 0%;" data-level="88%"></div>
+                </div>
+              </div>
+
+              <div class="skill-meter-item">
+                <div class="skill-info">
+                  <span class="skill-name">Flask Application & API Architecture</span>
+                  <span class="skill-pct">78%</span>
+                </div>
+                <div class="progress-bar-wrapper">
+                  <div class="progress-fill fill-pink" style="width: 0%;" data-level="78%"></div>
+                </div>
+              </div>
+
+              <div class="skill-meter-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5 / CSS3 Layouts</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="progress-bar-wrapper">
+                  <div class="progress-fill fill-orange" style="width: 0%;" data-level="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category: Soft Skills & Tools -->
+          <div class="skills-card glass-panel" id="card-soft-skills">
+            <div class="card-accent-line purple-accent"></div>
+            <h3 class="card-title text-glow"><span class="brackets">[</span> COGNITIVE & ADAPTIVE <span class="brackets">]</span></h3>
+            
+            <div class="chips-container">
+              <div class="soft-skill-chip" id="soft-comm">
+                <span class="chip-number">01 //</span>
+                <span class="chip-label">Communication</span>
+              </div>
+              <div class="soft-skill-chip" id="soft-prob">
+                <span class="chip-number">02 //</span>
+                <span class="chip-label">Problem Solving</span>
+              </div>
+              <div class="soft-skill-chip" id="soft-time">
+                <span class="chip-number">03 //</span>
+                <span class="chip-label">Time Management</span>
+              </div>
+              <div class="soft-skill-chip" id="soft-adapt">
+                <span class="chip-number">04 //</span>
+                <span class="chip-label">Strong Adaptability</span>
+              </div>
+              <div class="soft-skill-chip" id="soft-decision">
+                <span class="chip-number">05 //</span>
+                <span class="chip-label">Decision Making</span>
+              </div>
+              <div class="soft-skill-chip" id="soft-team">
+                <span class="chip-number">06 //</span>
+                <span class="chip-label">Teamwork Collaboration</span>
+              </div>
+            </div>
+
+            <!-- Supporting tools block -->
+            <div class="toolset-block">
+              <h4 class="toolset-subtitle">// ADDITIONAL DOCKETS</h4>
+              <div class="tools-list">
+                <span class="tool-tag">Unity Hub Engine</span>
+                <span class="tool-tag">MS Excel (Advanced)</span>
+                <span class="tool-tag">MS PowerPoint</span>
+                <span class="tool-tag">MS Word</span>
+                <span class="tool-tag">Git & Github</span>
+                <span class="tool-tag">Data Warehousing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="workspace-section">
+        <div class="section-corner tl"></div>
+        <div class="section-corner tr"></div>
+        <div class="section-corner bl"></div>
+        <div class="section-corner br"></div>
+
+        <div class="section-header">
+          <div class="header-prefix">// LIVE DEPLOYMENTS</div>
+          <h2 class="section-title">PROJECT ARCHIVE</h2>
+          <div class="header-divider"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-controls">
+          <button class="filter-btn active" data-filter="all" id="btn-filter-all">ALL_SYSTEMS</button>
+          <button class="filter-btn" data-filter="analytics" id="btn-filter-analytics">DATA_ANALYTICS</button>
+          <button class="filter-btn" data-filter="ai" id="btn-filter-ai">AI_&_AGENTS</button>
+          <button class="filter-btn" data-filter="development" id="btn-filter-dev">SOFTWARE_DEV</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-container">
+          
+          <!-- Project 1 -->
+          <article class="project-card glass-panel" data-category="analytics">
+            <div class="project-header">
+              <span class="project-num">PRJ_01</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">Social Media vs Productivity Data Visualization</h3>
+            <p class="project-desc">
+              An analytical framework parsing usage logs of social networks. Leveraged Python libraries (Pandas, Seaborn) to map correlation patterns and visualize distraction vs productivity levels.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Seaborn</span>
+              <span class="tech-badge">Pandas</span>
+              <span class="tech-badge">Data Vis</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-panel" data-category="ai">
+            <div class="project-header">
+              <span class="project-num">PRJ_02</span>
+              <span class="project-status active-status">ACTIVE</span>
+            </div>
+            <h3 class="project-name">AI Powered Monitoring & Image Sensors Data</h3>
+            <p class="project-desc">
+              Developed a streaming data processor mapping inputs from optical sensors. Tracks telemetry, detects edge conditions, and structures metadata for database indexing.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">OpenCV</span>
+              <span class="tech-badge">Sensor Stream</span>
+              <span class="tech-badge">SQL</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-panel" data-category="development">
+            <div class="project-header">
+              <span class="project-num">PRJ_03</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">Open World Game Using Unity Hub Engine</h3>
+            <p class="project-desc">
+              Designed and built an open-world interactive game. Custom state mechanics, responsive landscape rendering style, C# asset scripts, and optimized physics assets on Unity Hub.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Unity Hub</span>
+              <span class="tech-badge">C# Engine</span>
+              <span class="tech-badge">Game Design</span>
+              <span class="tech-badge">Responsive Physics</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-panel" data-category="ai">
+            <div class="project-header">
+              <span class="project-num">PRJ_04</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">Flask Application with Voice Recognition</h3>
+            <p class="project-desc">
+              A speech-to-intent engine exposed via secure REST endpoints. Converts real-time speech signals to structured application queries with microsecond execution pipelines.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Flask API</span>
+              <span class="tech-badge">Python NLP</span>
+              <span class="tech-badge">Speech API</span>
+              <span class="tech-badge">HTML5</span>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card glass-panel" data-category="development">
+            <div class="project-header">
+              <span class="project-num">PRJ_05</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">CRUD Application with Image Deduction</h3>
+            <p class="project-desc">
+              Fullstack web framework mapping transactional asset management. Implemented database schema queries, image categorization engines, and structured metadata deduction.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">MERN Stack</span>
+              <span class="tech-badge">SQL / NoSQL</span>
+              <span class="tech-badge">Image Processing</span>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card glass-panel" data-category="analytics">
+            <div class="project-header">
+              <span class="project-num">PRJ_06</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">TCS iON – RIO 45 Analytics Project</h3>
+            <p class="project-desc">
+              Intern research case study. Generated mathematical modeling frameworks, structured relational database analytics schemas, and drafted production metrics dashboards.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Data Modeling</span>
+              <span class="tech-badge">TCS Engine</span>
+              <span class="tech-badge">SQL Querying</span>
+              <span class="tech-badge">Report Vis</span>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card glass-panel" data-category="ai">
+            <div class="project-header">
+              <span class="project-num">PRJ_07</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">AI Powered Attendance Monitoring System</h3>
+            <p class="project-desc">
+              Integrated real-time face registration loops with automatic SQL log entry generation. High precision security check system leveraging Flask APIs and light computer vision modules.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">Flask Application</span>
+              <span class="tech-badge">Computer Vision</span>
+              <span class="tech-badge">SQL Logging</span>
+            </div>
+          </article>
+
+          <!-- Project 8 -->
+          <article class="project-card glass-panel" data-category="development">
+            <div class="project-header">
+              <span class="project-num">PRJ_08</span>
+              <span class="project-status completed">COMPLETED</span>
+            </div>
+            <h3 class="project-name">AI Powered Full Stack E-Commerce Website</h3>
+            <p class="project-desc">
+              An end-to-end retail ecosystem featuring product recommendation engines, responsive layout frames, state-managed shopping baskets, and transaction logs.
+            </p>
+            <div class="project-tech">
+              <span class="tech-badge">MERN Stack</span>
+              <span class="tech-badge">AI Recommendation</span>
+              <span class="tech-badge">REST Service</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TIMELINES SECTION -->
+      <section id="experience" class="workspace-section">
+        <div class="section-corner tl"></div>
+        <div class="section-corner tr"></div>
+        <div class="section-corner bl"></div>
+        <div class="section-corner br"></div>
+
+        <div class="section-header">
+          <div class="header-prefix">// EXPERIENCE & EDUCATION</div>
+          <h2 class="section-title">CHRONOLOGY MATRIX</h2>
+          <div class="header-divider"></div>
+        </div>
+
+        <div class="timeline-container">
+          
+          <!-- Column 1: Internships & Work -->
+          <div class="timeline-col">
+            <h3 class="timeline-col-title text-glow"><span class="brackets">[</span> WORK EXPERIENCE & INTERNSHIPS <span class="brackets">]</span></h3>
+            
+            <div class="timeline-nodes">
+              <!-- Node 1 -->
+              <div class="timeline-node">
+                <div class="node-marker"></div>
+                <div class="node-content glass-panel">
+                  <span class="node-date">2026 - PRESENT</span>
+                  <h4 class="node-title">Undergoing Work Experience</h4>
+                  <p class="node-location">// GRG Gen Nxt Foundation</p>
+                  <p class="node-desc">
+                    Conducting operational analyses, structuring data modeling frameworks, and validating algorithmic workflows to enhance digital education pipelines.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Node 2 -->
+              <div class="timeline-node">
+                <div class="node-marker"></div>
+                <div class="node-content glass-panel">
+                  <span class="node-date">2026</span>
+                  <h4 class="node-title">AI Development Intern</h4>
+                  <p class="node-location">// Robo Miracle Technology</p>
+                  <p class="node-desc">
+                    Programmed computer vision sensors and custom AI algorithms. Gained key hands-on deployment skillsets in smart sensing configurations.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Node 3 -->
+              <div class="timeline-node">
+                <div class="node-marker"></div>
+                <div class="node-content glass-panel">
+                  <span class="node-date">2025</span>
+                  <h4 class="node-title">Development Intern</h4>
+                  <p class="node-location">// Cyper Infotech</p>
+                  <p class="node-desc">
+                    Designed relational databases and modular backend scripts. Maintained CRUD endpoints and checked performance scalability.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Education -->
+          <div class="timeline-col">
+            <h3 class="timeline-col-title text-glow"><span class="brackets">[</span> EDUCATIONAL ROADMAP <span class="brackets">]</span></h3>
+            
+            <div class="timeline-nodes">
+              <!-- Node 1 -->
+              <div class="timeline-node">
+                <div class="node-marker edu-marker"></div>
+                <div class="node-content glass-panel">
+                  <span class="node-date">2024 - 2027</span>
+                  <h4 class="node-title">Bachelor of Computer Science with Data Analytics</h4>
+                  <p class="node-location">// Sri Ramakrishna College of Arts & Science</p>
+                  <p class="node-desc">
+                    Core focus on computational methodologies, statistical visualization, database query architectures, and web stack design.
+                  </p>
+                  <div class="node-metric">SCORE: 75% Academic Standing</div>
+                </div>
+              </div>
+
+              <!-- Node 2 -->
+              <div class="timeline-node">
+                <div class="node-marker edu-marker"></div>
+                <div class="node-content glass-panel">
+                  <span class="node-date">2023 - 2024</span>
+                  <h4 class="node-title">Higher Secondary Certificate (HSC)</h4>
+                  <p class="node-location">// Hindusthan Matric Higher Secondary School</p>
+                  <p class="node-desc">
+                    Major topics in Computer Science, Advanced Mathematics, and Scientific Principles.
+                  </p>
+                  <div class="node-metric">SCORE: 81% Academic Standing</div>
+                </div>
+              </div>
+
+              <!-- Node 3 -->
+              <div class="timeline-node">
+                <div class="node-marker edu-marker"></div>
+                <div class="node-content glass-panel">
+                  <span class="node-date">2021 - 2022</span>
+                  <h4 class="node-title">SSLC Certificate</h4>
+                  <p class="node-location">// Matriculation Board Education</p>
+                  <div class="node-metric">SCORE: 51% Academic Standing</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CREDENTIALS SECTION -->
+      <section id="credentials" class="workspace-section">
+        <div class="section-corner tl"></div>
+        <div class="section-corner tr"></div>
+        <div class="section-corner bl"></div>
+        <div class="section-corner br"></div>
+
+        <div class="section-header">
+          <div class="header-prefix">// AUTHENTICATIONS & HONORS</div>
+          <h2 class="section-title">CREDENTIAL DOCK</h2>
+          <div class="header-divider"></div>
+        </div>
+
+        <div class="credentials-tabs-wrapper">
+          <!-- Sub-navigation -->
+          <div class="cred-tabs">
+            <button class="cred-tab-btn active" data-tab="certs" id="btn-cred-certs">VALID_CERTIFICATES</button>
+            <button class="cred-tab-btn" data-tab="achievements" id="btn-cred-achieve">KEY_ACHIEVEMENTS</button>
+          </div>
+
+          <!-- Tab Content 1: Certificates -->
+          <div class="cred-tab-content active-tab-content" id="tab-certs">
+            <div class="cred-grid">
+              
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_TCS_01</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">Data Mining & Warehousing</h4>
+                <p class="cred-issuer">TCS iON Professional Certification</p>
+              </div>
+
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_TCS_02</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">Data Modeling & Visualization</h4>
+                <p class="cred-issuer">TCS iON Professional Certification</p>
+              </div>
+
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_TCS_RIO</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">TCS iON – RIO 45 Intern Project</h4>
+                <p class="cred-issuer">TCS iON Industrial Project Certificate</p>
+              </div>
+
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_AI_01</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">Introduction to Artificial Intelligence</h4>
+                <p class="cred-issuer">Academic Course Certification</p>
+              </div>
+
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_ML_01</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">Introduction to Machine Learning</h4>
+                <p class="cred-issuer">Academic Course Certification</p>
+              </div>
+
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_UNITY_ADV</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">Advanced Unity Platform Design</h4>
+                <p class="cred-issuer">Interactive Engine Development</p>
+              </div>
+
+              <div class="cred-card glass-panel">
+                <div class="cred-top">
+                  <span class="cred-code">// AUTH_CLOUD_AL</span>
+                  <span class="cred-stamp">VERIFIED</span>
+                </div>
+                <h4 class="cred-name">Cloud Computing Certification</h4>
+                <p class="cred-issuer">Alison Learning Portal</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab Content 2: Achievements -->
+          <div class="cred-tab-content" id="tab-achievements">
+            <div class="cred-grid">
+              
+              <div class="cred-card glass-panel award-card">
+                <div class="cred-top">
+                  <span class="cred-code">// CONF_AI_ECON</span>
+                  <span class="cred-stamp award-stamp">PRESENTED</span>
+                </div>
+                <h4 class="cred-name">International Conference on AI & Economic Growth</h4>
+                <p class="cred-issuer">Research paper presentation on automation economics.</p>
+              </div>
+
+              <div class="cred-card glass-panel award-card">
+                <div class="cred-top">
+                  <span class="cred-code">// CONF_AI_FLOOD</span>
+                  <span class="cred-stamp award-stamp">PRESENTED</span>
+                </div>
+                <h4 class="cred-name">Research Conference on AI Flood Risk Disaster</h4>
+                <p class="cred-issuer">Research publication mapping predictive flood simulations.</p>
+              </div>
+
+              <div class="cred-card glass-panel award-card">
+                <div class="cred-top">
+                  <span class="cred-code">// GAME_AI_CHESS</span>
+                  <span class="cred-stamp award-stamp">DEPLOYED</span>
+                </div>
+                <h4 class="cred-name">Chess Game with AI Assistant</h4>
+                <p class="cred-issuer">Programmed minimax decision nodes and dynamic UI game panels.</p>
+              </div>
+
+              <div class="cred-card glass-panel award-card">
+                <div class="cred-top">
+                  <span class="cred-code">// GAME_UNITY_RESP</span>
+                  <span class="cred-stamp award-stamp">DEPLOYED</span>
+                </div>
+                <h4 class="cred-name">Open World Game with Responsive Style</h4>
+                <p class="cred-issuer">Optimized engine performance loops and dynamic interface styles.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="workspace-section">
+        <div class="section-corner tl"></div>
+        <div class="section-corner tr"></div>
+        <div class="section-corner bl"></div>
+        <div class="section-corner br"></div>
+
+        <div class="section-header">
+          <div class="header-prefix">// ENCRYPTED TRANSMISSION</div>
+          <h2 class="section-title">COMMUNICATION LINK</h2>
+          <div class="header-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Details -->
+          <div class="contact-details glass-panel">
+            <h3 class="card-title text-glow"><span class="brackets">[</span> COMMS CHANNELS <span class="brackets">]</span></h3>
+            
+            <div class="info-link-list">
+              <a href="mailto:bharathwaj7070@gmail.com" class="info-link-item" id="contact-email-link">
+                <div class="icon-frame">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="info-details-text">
+                  <span class="info-lbl">EMAIL</span>
+                  <span class="info-val text-glow-cyan">bharathwaj7070@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:+918220716710" class="info-link-item" id="contact-phone-link">
+                <div class="icon-frame">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="info-details-text">
+                  <span class="info-lbl">CONTACT NUMBER</span>
+                  <span class="info-val text-glow-purple">+91 8220716710</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/bharathwaj" target="_blank" class="info-link-item" id="contact-linkedin-link">
+                <div class="icon-frame">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div class="info-details-text">
+                  <span class="info-lbl">LINKEDIN</span>
+                  <span class="info-val text-glow-teal">linkedin.com/in/bharathwaj</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/Bharath70122" target="_blank" class="info-link-item" id="contact-github-link">
+                <div class="icon-frame">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div class="info-details-text">
+                  <span class="info-lbl">GITHUB DATABASE</span>
+                  <span class="info-val text-glow-green">github.com/Bharath70122</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Language Section -->
+            <div class="language-section">
+              <h4 class="lang-title">// DECODING TRANSLATORS</h4>
+              <div class="lang-grid">
+                <div class="lang-box">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Fluent (R/W/S)</span>
+                </div>
+                <div class="lang-box">
+                  <span class="lang-name">Tamil</span>
+                  <span class="lang-level">Native (R/W/S)</span>
+                </div>
+                <div class="lang-box">
+                  <span class="lang-name">Hindi</span>
+                  <span class="lang-level">Conversational</span>
+                </div>
+                <div class="lang-box">
+                  <span class="lang-name">Kannada</span>
+                  <span class="lang-level">Basic Speak</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Interface -->
+          <div class="contact-terminal glass-panel">
+            <h3 class="card-title text-glow"><span class="brackets">[</span> LINK ENGINE <span class="brackets">]</span></h3>
+            
+            <form id="cyber-contact-form" class="terminal-form">
+              <div class="form-row">
+                <div class="input-container">
+                  <label for="usr-name" class="input-lbl">SENDER_NAME</label>
+                  <input type="text" id="usr-name" required placeholder="Identify your profile..." class="cyber-input">
+                </div>
+                <div class="input-container">
+                  <label for="usr-email" class="input-lbl">SENDER_MAIL</label>
+                  <input type="email" id="usr-email" required placeholder="Provide return coordinate..." class="cyber-input">
+                </div>
+              </div>
+
+              <div class="input-container message-container">
+                <label for="usr-msg" class="input-lbl">TRANSMISSION_TEXT</label>
+                <textarea id="usr-msg" required placeholder="Write your transmission parameters here..." class="cyber-input cyber-textarea"></textarea>
+              </div>
+
+              <div class="form-footer">
+                <div class="term-status-log" id="form-log-status">
+                  READY FOR OUTBOUND CONNECT...
+                </div>
+                <button type="submit" class="cyber-btn primary-btn submit-btn" id="btn-submit-comms">
+                  <span class="btn-text">INJECT PACKET</span>
+                  <span class="btn-arrow">&gt;&gt;</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom HUD Status Bar / Frame Footer -->
+    <footer class="hud-footer">
+      <div class="hud-footer-left">
+        <span class="hud-label-dim">COGNITIVE INDEX: SECURE</span>
+      </div>
+      <div class="hud-footer-center">
+        <span class="footer-decl font-mono">I hereby declare that the information furnished is correct to my best knowledge.</span>
+      </div>
+      <div class="hud-footer-right">
+        <span class="hud-label-dim">© 2026 BHARATHWAJ. ALL RIGHTS SECURED.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
